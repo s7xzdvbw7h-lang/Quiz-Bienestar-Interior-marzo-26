@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 
-const RESET_URL = "https://daninavarro.com.ar/reset";
+const RESET_URL = "https://mpago.la/1thKpjy";
 const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw5OM2TukvtEeqYj7a2Mw40ETWVSimu4WoQCrYMaqC-GVsXZwntG3y7xqbgDLarlSYThQ/exec";
 
 import { AREAS, TIPS, LABELS, EDITION } from "../shared/content.js";
@@ -184,7 +184,7 @@ export default function App() {
         <div style={{background:"#FDFAF5",border:`2px solid ${g}`,borderRadius:18,padding:"24px 22px",textAlign:"center",marginBottom:14}}><span style={{fontSize:26}}>📬</span><h3 style={{fontFamily:sf,fontSize:18,fontWeight:600,marginTop:8,marginBottom:6}}>Revisá tu correo</h3><p style={{fontSize:13,lineHeight:1.6,color:"#4A3B33",maxWidth:370,margin:"0 auto"}}>{mailOk?<>Te enviamos tu mapa a <strong style={{color:"#4A3B33"}}>{email}</strong>, y en los próximos días te llegan micro-acciones para tus áreas prioritarias. Si no lo ves, mirá en spam o promociones.</>:<>No pudimos enviarte el mail ahora. Sacale captura a esta pantalla para guardar tu mapa y volvé a intentarlo en unos minutos.</>}</p></div>
 
         <div style={{background:"linear-gradient(180deg,#FDFAF5,#E4D3CD)",borderTop:"3px solid #C2A878",borderRadius:18,padding:"28px 22px",textAlign:"center",marginBottom:20}}>
-          <h2 style={{fontFamily:sf,fontSize:20,fontWeight:600,color:"#4A3B33",marginBottom:8}}>¿Querés ir más allá?</h2><p style={{fontSize:13,lineHeight:1.6,color:"#4A3B33",maxWidth:360,margin:"0 auto 16px"}}>Seguí con el <strong style={{color:"#8E4E52"}}>Reset</strong>, mi programa de 7 días para acompañarte paso a paso.</p><a href={RESET_URL} target="_blank" rel="noopener noreferrer" style={{...btn,maxWidth:320,margin:"0 auto",display:"block",textDecoration:"none",textAlign:"center"}}>Conocé el Reset</a>
+          <h2 style={{fontFamily:sf,fontSize:20,fontWeight:600,color:"#4A3B33",marginBottom:8}}>¿Querés ir más allá?</h2><p style={{fontSize:13,lineHeight:1.6,color:"#4A3B33",maxWidth:360,margin:"0 auto 16px"}}><strong style={{color:"#8E4E52"}}>Seguí con RESET</strong> · Salí del modo supervivencia: rutinas cortas y un protocolo de 30 días para acompañarte paso a paso.</p><a href={RESET_URL} target="_blank" rel="noopener noreferrer" style={{...btn,maxWidth:320,margin:"0 auto",display:"block",textDecoration:"none",textAlign:"center"}}>Quiero RESET · $14.900</a>
         </div>
 
         <p style={{fontSize:12.5,lineHeight:1.5,color:"#4A3B33",textAlign:"center",maxWidth:400,margin:"0 auto 14px"}}>Este mapa es una herramienta de autoconocimiento. No es un diagnóstico ni reemplaza la atención médica, nutricional o psicológica.</p>

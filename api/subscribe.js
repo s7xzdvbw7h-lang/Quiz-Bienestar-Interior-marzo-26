@@ -125,7 +125,7 @@ function buildEmailHtml(name, scores, avgScore) {
 
     <!-- CTA -->
     <div style="text-align:center;margin-bottom:28px">
-      <p style="font-size:13px;line-height:1.6;color:#4A3B33;margin:0 0 14px">Seguí con el Reset, mi programa de 7 días para acompañarte paso a paso.</p>
+      <p style="font-size:13px;line-height:1.6;color:#4A3B33;margin:0 0 14px">Seguí con RESET, mi guía de 7 días: 5 prácticas de 10 minutos o menos para salir del modo supervivencia.</p>
       <a href="${RESET_URL}" style="display:inline-block;background:#8E4E52;color:#F7F1E9;text-decoration:none;font-weight:600;font-size:14px;padding:13px 28px;border-radius:12px">Conocé el Reset</a>
     </div>
 
